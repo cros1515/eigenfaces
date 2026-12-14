@@ -1,0 +1,19 @@
+{
+    "accuracy": 0.98,
+    "precision_macro": 0.9854166666666666,
+    "recall_macro": 0.9833333333333332,
+    "f1_macro": 0.9814285714285713,
+    "accuracy_validacion": 0.9333333333333335,
+    "componentes_pca": 100,
+    "dimension_original": 4096,
+    "varianza_explicada": 94.36714935302734,
+    "imagenes_entrenamiento": 300,
+    "imagenes_prueba": 100,
+    "predicciones_correctas": 98,
+    "predicciones_incorrectas": 2,
+    "mejores_parametros": {
+        "svm__C": 10,
+        "svm__gamma": 0.001
+    },
+    "tiempo_segundos": 15.375871896743774
+}
